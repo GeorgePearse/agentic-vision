@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-vision"
+version = "0.1.0"
+description = "Template project for GEPA-style prompt evolution with Qwen models"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "George Pearse" }]
+dependencies = [
+  "openai>=1.46.0",
+  "pydantic>=2.8.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+agentic-vision-gepa = "agentic_vision.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentic_vision"]
