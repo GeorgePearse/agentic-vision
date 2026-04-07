@@ -1,0 +1,14 @@
+[
+  {
+    "image": "path/to/image1.jpg",
+    "query": "detect all vehicles",
+    "detections": "[{\"label\": \"car\", \"bbox\": [100, 150, 300, 400], \"confidence\": 0.95}]",
+    "_inputs": ["image", "query"]
+  },
+  {
+    "image": "https://example.com/image2.jpg",
+    "query": "",
+    "detections": "[{\"label\": \"person\", \"bbox\": [50, 100, 150, 350], \"confidence\": 0.88}]",
+    "_inputs": ["image", "query"]
+  }
+]

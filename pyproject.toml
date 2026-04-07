@@ -13,6 +13,7 @@ dependencies = [
   "openai>=1.46.0",
   "pydantic>=2.8.0",
   "python-dotenv>=1.0.1",
+  "dspy>=2.6.0",
 ]
 
 [project.scripts]
